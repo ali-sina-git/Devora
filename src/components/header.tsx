@@ -12,7 +12,7 @@ const Header = () => {
                 <div className="flex gap-5">
                     <ThemeButton />
                     <button className="w-25 h-10 border-(--button-primary) border rounded-md hover:bg-(--button-secondary-hover) text-(--text-primary) ">Log in</button>
-                    <button className="w-30 h-10 bg-(--button-primary) hover:bg-(--button-primary-hover) rounded-md text-white">Get Started</button>
+                    <button className="w-35 h-10 bg-(--button-primary) hover:bg-(--button-primary-hover) rounded-md text-white">Get Started</button>
                 </div>
             </div>
         </header>

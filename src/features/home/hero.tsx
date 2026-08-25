@@ -11,9 +11,9 @@ const Hero = () => {
                     <h1 className="font-semibold text-4xl xl:text-[54px] lg:text-5xl w-full leading-tight">
                         Manage your <br />
                         developer journey <br />
-                        <span className="text-(--color-primary-border)"> in one place.</span>
+                        <span className="text-(--primary)"> in one place.</span>
                     </h1>
-                    <p className="text-xl w-full text-(--color-text-secondary) leading-relaxed">
+                    <p className="text-xl w-full text-(--text-secondary) leading-relaxed">
                         Devora helps you unify your GitHub activity,
                         projects, skills and tasks so you can focus
                         on building amazing things.

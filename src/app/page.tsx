@@ -1,9 +1,11 @@
 import Hero from "../features/home/hero";
+import TrustedBy from "../features/home/trustedBy";
 
 export default function Home() {
   return (
-    <main className="mt-23 flex flex-col gap-5">
+    <main className="mt-23 flex flex-col gap-6">
       <Hero />
+      <TrustedBy />
     </main>
   );
 }
