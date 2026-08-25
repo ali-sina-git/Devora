@@ -6,7 +6,7 @@ import { Autoplay } from "swiper/modules";
 
 const TrustedBy = () => {
     return (
-        <div className="w-full h-45 flex flex-col justify-between items-center border-b border-t border-(--white)/5 py-7.5">
+        <div className="w-full h-45 flex flex-col justify-between items-center border-b border-t border-(--text-primary)/7 py-7.5">
             <h2 className="text-lg text-(--text-muted) font-semibold">
                 TRUSTED BY DEVELOPERS USING
             </h2>

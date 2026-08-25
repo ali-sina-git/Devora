@@ -19,11 +19,11 @@ const Hero = () => {
                         on building amazing things.
                     </p>
                     <div className="flex max-sm:flex-col gap-5 max-sm:w-full">
-                        <button className="flex gap-2 items-center justify-center w-full sm:w-50 h-12 bg-(--button-primary) hover:bg-(--button-primary-hover) rounded-md text-white">
+                        <button className="flex gap-2 items-center justify-center font-semibold w-full sm:w-50 h-12 bg-(--button-primary) hover:bg-(--button-primary-hover) rounded-md text-white">
                             Get Started for Free
                             <IoMdArrowForward className="w-5 h-5" />
                         </button>
-                        <button className="w-full sm:w-35 h-12 border-(--button-primary) border rounded-md hover:bg-(--button-secondary-hover) ">
+                        <button className="w-full sm:w-35 h-12 font-semibold border-(--button-primary) border rounded-md hover:bg-(--button-secondary-hover) ">
                             Learn More
                         </button>
                     </div>
