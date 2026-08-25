@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-:root {
+/* :root {
   --color-primary-start: #5938EC;
   --color-primary-end: #7047F5;
   --color-primary-hover-start: #6A46F5;
@@ -37,8 +37,8 @@
   --color-primary-hover-end: #7C5CFF;
   --color-primary-text: #FFFFFF;
   --color-primary-border: #7047F5;
-  --color-background: #0b1120;
-  --color-surface: #111827;
+  --color-background: #00030F;
+  --color-surface: #00020C;
   --color-surface-secondary: #1e293b;
   --color-surface-hover: #273449;
   --color-primary: #3B82F6;
@@ -58,5 +58,191 @@
   --color-info: #38bdf8;
   --color-info-soft: #082f49;
   --color-overlay: #00000066;
+} */
+
+/* ========================================
+   DEVSPACE DESIGN TOKENS
+======================================== */
+
+:root {
+  /* ===============================
+     LIGHT THEME
+  =============================== */
+
+  /* Backgrounds */
+  --background: #f8fafc;
+  --background-secondary: #f1f5f9;
+  --background-tertiary: #e9eef6;
+
+  /* Surfaces / Cards */
+  --surface: #ffffff;
+  --surface-secondary: #f8fafc;
+  --surface-elevated: #ffffff;
+
+  /* Borders */
+  --border: #e2e8f0;
+  --border-secondary: #cbd5e1;
+  --border-primary: #ddd6fe;
+
+  /* Brand / Purple */
+  --primary: #6d3df5;
+  --primary-hover: #5b21d6;
+  --primary-light: #8b5cf6;
+  --primary-bright: #a855f7;
+
+  /* Purple backgrounds */
+  --primary-soft: #f3e8ff;
+  --primary-muted: #ede9fe;
+
+  /* Other accents */
+  --blue: #2563eb;
+  --blue-light: #3b82f6;
+
+  --green: #16a34a;
+  --green-light: #22c55e;
+
+  --orange: #d97706;
+  --orange-light: #f59e0b;
+
+  --red: #dc2626;
+
+  /* Text */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-tertiary: #64748b;
+  --text-muted: #94a3b8;
+
+  /* White / Black */
+  --white: #ffffff;
+  --black: #000000;
+
+  /* Header */
+  --header-background: #ffffff;
+  --header-border: #e2e8f0;
+
+  /* Buttons */
+  --button-primary: #6d3df5;
+  --button-primary-hover: #5b21d6;
+  --button-secondary: #ffffff;
+  --button-secondary-hover: #f8fafc;
+
+  /* Shadows */
+  --shadow-card: 0 8px 30px rgba(15, 23, 42, 0.06);
+  --shadow-primary: 0 0 30px rgba(109, 61, 245, 0.20);
 }
 
+
+/* ========================================
+   DARK THEME
+======================================== */
+
+.dark {
+
+  /* ===============================
+     BACKGROUNDS
+  =============================== */
+
+  --background: #00030f;
+  --background-secondary: #060b18;
+  --background-tertiary: #0b101e;
+
+
+  /* ===============================
+     SURFACES / CARDS
+  =============================== */
+
+  --surface: #060b18;
+  --surface-secondary: #0b101e;
+  --surface-elevated: #0c111f;
+
+
+  /* ===============================
+     BORDERS
+  =============================== */
+
+  --border: #151d31;
+  --border-secondary: #1b2740;
+  --border-primary: #30256b;
+
+
+  /* ===============================
+     BRAND / PURPLE
+  =============================== */
+
+  --primary: #6d3df5;
+  --primary-hover: #7c4dff;
+  --primary-light: #8b5cf6;
+  --primary-bright: #a855f7;
+
+
+  /* ===============================
+     PURPLE BACKGROUNDS
+  =============================== */
+
+  --primary-soft: #130d2e;
+  --primary-muted: #21164d;
+
+
+  /* ===============================
+     ACCENT COLORS
+  =============================== */
+
+  --blue: #3b82f6;
+  --blue-light: #60a5fa;
+
+  --green: #22c55e;
+  --green-light: #4ade80;
+
+  --orange: #d88922;
+  --orange-light: #f59e0b;
+
+  --red: #ef4444;
+
+
+  /* ===============================
+     TEXT
+  =============================== */
+
+  --text-primary: #f8fafc;
+  --text-secondary: #a1aabd;
+  --text-tertiary: #7f8ba3;
+  --text-muted: #64748b;
+
+
+  /* ===============================
+     WHITE / BLACK
+  =============================== */
+
+  --white: #ffffff;
+  --black: #000000;
+
+
+  /* ===============================
+     HEADER
+  =============================== */
+
+  --header-background: #060914;
+  --header-border: #111827;
+
+
+  /* ===============================
+     BUTTONS
+  =============================== */
+
+  --button-primary: #6d3df5;
+  --button-primary-hover: #7c3aed;
+
+  --button-secondary: transparent;
+  --button-secondary-hover: #0b101e;
+
+
+  /* ===============================
+     SHADOWS / GLOW
+  =============================== */
+
+  --shadow-card:
+    0 8px 30px rgba(0, 0, 0, 0.35);
+
+  --shadow-primary:
+    0 0 30px rgba(109, 61, 245, 0.30);
+}
