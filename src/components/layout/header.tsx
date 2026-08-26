@@ -1,6 +1,6 @@
 'use client'
 
-import ThemeButton from "./themeButton"
+import ThemeButton from "../themeButton";
 
 const Header = () => {
     return (
