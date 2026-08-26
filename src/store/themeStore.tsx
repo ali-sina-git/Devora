@@ -6,7 +6,7 @@ type Theme = 'dark' | 'light';
 interface ThemeStore {
     theme: Theme;
     setTheme: (theme: Theme) => void;
-    toggleTheme: () => void;
+    themeToggle: () => void;
 }
 
 const useThemeStore = create<ThemeStore>((set) => ({
@@ -14,7 +14,7 @@ const useThemeStore = create<ThemeStore>((set) => ({
 
     setTheme: (theme) => set({ theme }),
 
-    toggleTheme: () =>
+    themeToggle: () =>
         set((state) => ({
             theme: state.theme === "dark" ? "light" : "dark",
         })),
