@@ -9,15 +9,23 @@ interface ThemeStore {
     themeToggle: () => void;
 }
 
-const useThemeStore = create<ThemeStore>((set) => ({
-    theme: "dark",
+const useThemeStore = create<ThemeStore>()(
+    persist(
+        (set) => ({
+            theme: "dark",
 
-    setTheme: (theme) => set({ theme }),
+            setTheme: (theme) => set({ theme }),
 
-    themeToggle: () =>
-        set((state) => ({
-            theme: state.theme === "dark" ? "light" : "dark",
-        })),
-}))
+            themeToggle: () =>
+                set((state) => ({
+                    theme: state.theme === "dark" ? "light" : "dark",
+                })),
+        }),
+        {
+            name: "theme-storage",
+        }
+
+    )
+)
 
 export default useThemeStore;
