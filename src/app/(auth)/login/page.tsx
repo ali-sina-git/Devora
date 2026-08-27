@@ -1,9 +1,9 @@
+import LoginForm from "@/src/features/auth/login/LoginForm";
+
 const Login = () => {
     return (
-        <div className="w-full justify-center items-center ">
-            <div className="w-[95%] ">
-
-            </div>
+        <div>
+            <LoginForm />
         </div>
     )
 }

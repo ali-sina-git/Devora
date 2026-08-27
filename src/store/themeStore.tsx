@@ -1,10 +1,8 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 
-type Theme = 'dark' | 'light';
-
 interface ThemeStore {
-    theme: Theme;
+    theme: 'dark' | 'light';
     themeToggle: () => void;
 }
 
