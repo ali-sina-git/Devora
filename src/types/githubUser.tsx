@@ -1,4 +1,5 @@
 export interface GithubUser {
+    public_repos: number,
     name: string | null,
     login: string,
     avatar_url: string,
