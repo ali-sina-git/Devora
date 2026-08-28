@@ -2,12 +2,11 @@ import { useQuery } from "@tanstack/react-query"
 import getGithubUser from "../services/getGithubUser"
 
 const useGithubUser = (userName: string) => {
-    useQuery({
+    return useQuery({
         queryKey: ['github-user', userName],
 
-        queryFn: () => {
-            getGithubUser(userName)
-        }
+        queryFn: () => getGithubUser(userName),
+
     });
 };
 

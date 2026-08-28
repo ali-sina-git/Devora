@@ -1,9 +1,10 @@
 import axios from "axios"
+import { GithubUser } from "../types/githubUser";
 
-const getGithubUser = (userName : string) => {
-    const res = axios.get('https://api.github.com/users/{username}');
+const getGithubUser = async (userName: string): Promise<GithubUser> => {
+    const res = await axios.get(`https://api.github.com/users/${userName}`);
 
-    return res;
+    return res.data;
 }
 
 export default getGithubUser;
