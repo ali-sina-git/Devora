@@ -40,7 +40,7 @@ const AuthLayout = ({ children, }: { children: React.ReactNode }) => {
                         <img src="/images/login-pic.png" alt="" className="w-100" />
                     </div>
                 </div>
-                <div className="w-full lg:w-[50%] h-full max-lg:border max-lg:rounded-2xl lg:border-l :border-(--border) p-10 flex justify-center
+                <div className="w-full lg:w-[50%] h-full max-lg:border max-lg:rounded-2xl lg:border-l border-(--border) p-10 flex justify-center
                     xs:bg-linear-to-r xs:from-(--surface)/80 xs:to-(--surface-elevated)/30 lg:rounded-e-2xl"
                 >
                     {children}
