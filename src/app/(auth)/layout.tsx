@@ -5,9 +5,9 @@ import { RxPeople } from "react-icons/rx";
 
 const AuthLayout = ({ children, }: { children: React.ReactNode }) => {
     return (
-        <div className="w-full flex justify-center items-center p-7 ">
+        <div className="w-full flex justify-center items-center p-3 xs:p-7 ">
             <div className="w-full h-150 bg-(--primary-soft)/45 rounded-2xl flex border border-(--border) shadow-md">
-                <div className="w-[50%] p-10">
+                <div className="w-[50%] p-10 relative hidden lg:flex flex-col">
                     <div className="h-10 flex items-center">
 
                     </div>
@@ -36,10 +36,12 @@ const AuthLayout = ({ children, }: { children: React.ReactNode }) => {
                             Built for developers
                         </p>
                     </div>
-                    {/* <img src="/images/login-pic.png" alt="" className="w-100" /> */}
+                    <div className="absolute -z-1 bottom-10 right-10 hidden lg:flex">
+                        <img src="/images/login-pic.png" alt="" className="w-100" />
+                    </div>
                 </div>
-                <div className="w-[50%] h-full border-l border-(--border) p-10 flex justify-center
-                    bg-linear-to-r from-(--surface)/80 to-(--surface-elevated)/30 rounded-e-2xl"
+                <div className="w-full lg:w-[50%] h-full max-lg:border max-lg:rounded-2xl lg:border-l :border-(--border) p-10 flex justify-center
+                    xs:bg-linear-to-r xs:from-(--surface)/80 xs:to-(--surface-elevated)/30 lg:rounded-e-2xl"
                 >
                     {children}
                 </div>
