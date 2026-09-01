@@ -1,9 +1,17 @@
+'use client'
+
 import { Button } from "@/src/components/ui/button";
 import { Input } from "@/src/components/ui/input";
 import Link from "next/link";
 import { GoArrowRight } from "react-icons/go";
+import { useState } from "react";
 
 const LoginForm = () => {
+    const [username, setUsername] = useState('');
+    const submitUsername = () => {
+        localStorage.setItem('username', username);
+    }
+
     return (
         <div className="w-75 xs:w-85 sm:w-130 md:w-150 lg:w-100 xl:w-125 h-130 p-10 flex flex-col items-center gap-5
             rounded-2xl bg-(--surface-secondary) border border-(--border)"
@@ -16,7 +24,7 @@ const LoginForm = () => {
             </p>
             <div className="w-full flex flex-col gap-2">
                 <label htmlFor="" className="text-(--text-primary)">User name</label>
-                <Input type="text" placeholder="Enter your user name..." className="h-10" />
+                <Input value={username} onChange={(e) => { setUsername(e.target.value) }} type="text" placeholder="Enter your user name..." className="h-10" />
             </div>
             <div className="w-full flex flex-col gap-2">
                 <label htmlFor="" className="text-(--text-primary)">Password</label>
@@ -28,9 +36,11 @@ const LoginForm = () => {
                     Remember me
                 </p>
             </div>
-            <Button variant={'primary'} className={'h-10 w-full gap-2'}>
-                Sign in
-                <GoArrowRight className="w-5 h-5"/>
+            <Button onClick={submitUsername} variant={'primary'} className={'h-10 w-full'}>
+                <Link href={'/dashboard'} className="w-full h-full flex justify-center items-center gap-2">
+                    Sign in
+                    <GoArrowRight className="w-5 h-5" />
+                </Link>
             </Button>
             <p className="text-(--text-primary) text-sm">Dont have an account? <Link href={'/register'} className="text-(--primary)">Sign up</Link></p>
         </div>

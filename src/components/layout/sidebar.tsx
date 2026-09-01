@@ -10,13 +10,21 @@ import { FaTasks } from "react-icons/fa";
 import { IoSettingsOutline } from "react-icons/io5";
 import { usePathname } from "next/navigation";
 import { LiaTimesSolid } from "react-icons/lia";
+import { useEffect, useState } from "react";
 
 const Sidebar = () => {
     const { isSidebarOpen, closeSidebar } = useSidebarStore();
 
+    const [username, setUsername] = useState<string | null>(null);
+
+    useEffect(() => {
+        const username = localStorage.getItem('username')
+        setUsername(username);
+    }, [])
+
     const linkArray = [
         { id: 1, title: 'Dashboard', href: '/dashboard', icon: <MdOutlineSpaceDashboard /> },
-        { id: 2, title: 'Profile', href: '/profile', icon: <CgProfile /> },
+        { id: 2, title: 'Profile', href: `/profile/${username}`, icon: <CgProfile /> },
         { id: 3, title: 'Projects', href: '/projects', icon: <GoProjectRoadmap /> },
         { id: 4, title: 'Tasks', href: '/tasks', icon: <FaTasks /> },
         { id: 5, title: 'Settings', href: '/settings', icon: <IoSettingsOutline /> },
@@ -40,7 +48,7 @@ const Sidebar = () => {
                     <div className="flex items-center justify-between w-full">
                         <h1 className="text-(--text-primary) text-2xl ">Devora</h1>
                         <button onClick={closeSidebar} className="md:hidden">
-                            <LiaTimesSolid className="w-5 h-5 text-(--text-primary)"/>
+                            <LiaTimesSolid className="w-5 h-5 text-(--text-primary)" />
                         </button>
                     </div>
                     <nav className="flex flex-col gap-2">

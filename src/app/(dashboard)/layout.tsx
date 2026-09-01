@@ -2,7 +2,7 @@
 
 import Sidebar from "@/src/components/layout/sidebar";
 import SidebarButton from "@/src/components/sidebarButton";
-import { usePathname } from "next/navigation";
+// import { usePathname } from "next/navigation";
 
 const DashboardLayout = ({ children, }: { children: React.ReactNode }) => {
     return (
@@ -14,7 +14,9 @@ const DashboardLayout = ({ children, }: { children: React.ReactNode }) => {
             </div>
             <Sidebar />
             <div className="p-5">
-                {children}
+                <div className="w-260">
+                    {children}
+                </div>
             </div>
         </div>
     )

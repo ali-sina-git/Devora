@@ -6,7 +6,15 @@ import { BsPeople } from "react-icons/bs";
 import { TbUserPlus } from "react-icons/tb";
 
 const StatsCard = () => {
-    const { data, isLoading, isError } = useGithubUser('ali-sina-git');
+    const username =  localStorage.getItem('username')
+    if(!username) {
+        return(
+            <div>
+                errorrrrrrrrrrrrr
+            </div>
+        )
+    }
+    const { data, isLoading, isError } = useGithubUser(username);
     const stats = [
         { id: 1, title: 'Repositories', icon: <RiGitRepositoryLine className="w-10 h-10" />, data: data?.public_repos },
         { id: 2, title: 'Followers', icon: <BsPeople className="w-10 h-10" />, data: data?.followers },
@@ -26,7 +34,7 @@ const StatsCard = () => {
     }
 
     return (
-        <div className="w-255 flex justify-between ">
+        <div className="w-full flex justify-between ">
             {stats.map((statItem) => {
                 return (
                     <div key={statItem.id} className="w-80 h-24 p-5 flex gap-3 text-xl bg-(--surface) rounded-2xl text-(--primary)/50">

@@ -5,5 +5,7 @@ export interface GithubUser {
     avatar_url: string,
     bio: string | null,
     followers: number,
-    following: number
+    following: number,
+    created_at: string,
+    updated_at: string
 }
