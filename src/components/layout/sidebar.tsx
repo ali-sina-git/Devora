@@ -37,7 +37,7 @@ const Sidebar = () => {
                 className="fixed inset-0 bg-black/50 md:hidden"
                 onClick={closeSidebar}
             />)}
-            <aside className={clsx("h-screen w-70 bg-(--surface-secondary) transition-transform duration-300n border-r border-(--border) p-5 flex flex-col justify-between max-md:absolute md:translate-x-0",
+            <aside className={clsx("h-screen absolute md:sticky z-50 top-0 w-70 bg-(--surface-secondary) transition-transform duration-300n border-r border-(--border) p-5 flex flex-col justify-between -translate-x-full md:translate-x-0",
                 {
                     "translate-x-0": isSidebarOpen,
                     "-translate-x-full": !isSidebarOpen,
