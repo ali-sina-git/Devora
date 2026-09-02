@@ -5,13 +5,15 @@ type Props = {
 };
 
 import UserInfo from "@/src/features/profile/userInfo";
+import RepoList from "@/src/features/profile/repoList";
 
 const Profile = async (params: Props) => {
-    const username = await params;
+    const username = params;
 
     return (
-        <div className="w-full">
+        <div className="w-full flex flex-col gap-5">
             <UserInfo/>
+            <RepoList />
         </div>
     )
 }

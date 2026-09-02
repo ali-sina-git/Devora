@@ -3,7 +3,7 @@ import getCommits from "../services/getCommits";
 
 const useCommits = (username : string) => {
     return useQuery({
-        queryKey: ['recent-activity', username],
+        queryKey: ['commits', username],
 
         queryFn: () => getCommits(username),
     });

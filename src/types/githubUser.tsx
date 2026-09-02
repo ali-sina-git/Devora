@@ -7,5 +7,6 @@ export interface GithubUser {
     followers: number,
     following: number,
     created_at: string,
-    updated_at: string
+    updated_at: string,
+    location: string
 }
