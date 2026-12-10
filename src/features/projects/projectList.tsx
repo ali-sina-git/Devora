@@ -3,7 +3,6 @@
 import useGithubRepo from "@/src/hooks/useGithubRepo";
 import { MdOutlineComputer } from "react-icons/md";
 import { useState } from "react";
-import { Button } from "@/src/components/ui/button";
 
 const ProjectList = () => {
     const username = localStorage.getItem('username');
